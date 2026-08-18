@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ocean-fno-forecast"
+version = "0.1.0"
+description = "Code for three-dimensional ocean field prediction with Fourier neural operators."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = [
+  "click>=8.1",
+  "numpy>=1.24,<2",
+  "torch>=2.0,<2.1",
+  "torchvision>=0.15,<0.16",
+  "pillow>=9.0",
+  "requests>=2.28",
+  "wandb>=0.15",
+  "h5py>=3.8",
+  "zarr>=2.16",
+  "neuraloperator==0.2.0",
+  "tensorly>=0.8",
+  "opt-einsum>=3.3",
+  "tensorly-torch>=0.4",
+]
+
+[project.optional-dependencies]
+preprocess = [
+  "netCDF4>=1.6",
+  "scipy>=1.10",
+  "xarray>=2023.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools]
+license-files = ["LICENSE"]

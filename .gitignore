@@ -1,0 +1,47 @@
+# Local data and derived artifacts
+data/*
+!data/README.md
+runs/
+outputs/
+results/
+checkpoints/
+forecasts/
+*.npy
+*.npz
+*.nc
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.downloading
+*.raysync.downloading
+
+# Small real-data demo shipped with the repository
+!data/demo/
+!data/demo/*.npy
+!data/demo/*.npz
+*.csv
+*.log
+
+# Generated figures and media
+*.png
+*.pdf
+*.svg
+*.eps
+*.gif
+*.mp4
+
+# Python and tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.idea/
+.vscode/

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Prediction of three-dimensional ocean temperature, salinity and current fields based on Fourier neural operators"
+message: "Please cite the associated Ocean Modelling article when using this code."
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Xu
+    given-names: Guangjun
+  - family-names: Shi
+    given-names: Yucheng
+  - family-names: Zhu
+    given-names: Xueming
+  - family-names: Jing
+    given-names: Zhao
+  - family-names: Zhou
+    given-names: Shuyi
+  - family-names: Xu
+    given-names: Jiexin
+  - family-names: Xu
+    given-names: Huabing
+  - family-names: Wang
+    given-names: Guancheng
+  - family-names: Fu
+    given-names: Dongyang
+  - family-names: Dong
+    given-names: Changming
+doi: 10.1016/j.ocemod.2025.102674
